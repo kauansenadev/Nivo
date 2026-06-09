@@ -1,0 +1,189 @@
+/* PALETA DE CORES NIVO */
+:root {
+    --nivo-primaria: #08446A;   /* Azul Profundo (Cabeçalho e Títulos) */
+    --nivo-secundaria: #2E85BA; /* Azul Dinâmico (Botões e Detalhes) */
+    --nivo-acento: #58ABBD;     /* Azul Claro (Destaques/Hover) */
+    --nivo-fundo: #F8F9FA;      /* Fundo do site (Sky Gray) */
+    --nivo-texto: #4A4A4A;      /* Cor do texto geral */
+}
+
+/* Estilos Gerais */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--nivo-fundo);
+    color: var(--nivo-texto);
+    margin: 0;
+    padding: 0;
+    transition: background-color 0.3s;
+}
+
+/* Cabeçalho Profissional NIVO */
+/* Cabeçalho Profissional NIVO - Fundo Branco */
+.cabecalho-nivo {
+    background-color: #f7f7f7; /* Cabeçalho agora é branco */
+    color: var(--nivo-primaria); /* Textos do cabeçalho em azul */
+    padding: 15px 40px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08); /* Sombra mais leve e sutil */
+}
+
+/* Container da Logo Pura (Sem caixas ou fundos) */
+.logo-nivo {
+    display: flex;
+    align-items: center;
+}
+
+/* A Imagem da Logo sem filtros */
+.nivo-logo-imagem {
+    max-height: 90px; /* Tamanho ajustável da logo */
+    width: auto;
+    display: block;
+    object-fit: contain; 
+}
+
+/* Controles do Menu */
+.controles-configuracao {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.controles-configuracao label {
+    font-weight: bold;
+    color: var(--nivo-primaria); /* Label agora fica azul para ler no fundo branco */
+    margin-right: 5px;
+}
+
+/* Campos de seleção (Ativo e Tema) */
+.controles-configuracao select {
+    padding: 8px 15px;
+    border-radius: 6px;
+    border: 1px solid var(--nivo-secundaria); /* Borda azul elegante */
+    font-size: 14px;
+    font-weight: bold;
+    color: var(--nivo-primaria);
+    background-color: #FFFFFF;
+}
+
+/* O Botão NIVO - Azul */
+.controles-configuracao button {
+    padding: 8px 15px;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: bold;
+    background-color: var(--nivo-secundaria); /* Fundo azul dinâmico */
+    color: #FFFFFF; /* Texto branco */
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.1s;
+    border: none;
+}
+
+/* Efeito ao passar o mouse no botão */
+.controles-configuracao button:hover {
+    background-color: var(--nivo-primaria); /* Muda para o azul escuro */
+}
+
+.controles-configuracao button:active {
+    transform: scale(0.98);
+}
+
+/* Controles do Menu */
+.controles-configuracao {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.controles-configuracao label {
+    font-weight: bold;
+    margin-right: 5px;
+}
+
+.controles-configuracao select, .controles-configuracao button {
+    padding: 8px 15px;
+    border-radius: 6px;
+    border: none;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.controles-configuracao select {
+    color: var(--nivo-primaria);
+    background-color: white;
+}
+
+/* O Botão NIVO */
+.controles-configuracao button {
+    background-color: var(--nivo-secundaria);
+    color: white;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.1s;
+    border: 1px solid rgba(255,255,255,0.2);
+}
+
+.controles-configuracao button:hover {
+    background-color: var(--nivo-acento);
+}
+
+.controles-configuracao button:active {
+    transform: scale(0.98);
+}
+
+/* Layout dos Widgets (CSS Grid) */
+.painel-container {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+    max-width: 1300px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+.coluna-direita {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.caixa-widget {
+    background-color: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 6px 12px rgba(0,0,0,0.08);
+    transition: background-color 0.3s;
+}
+
+/* Estilo dos Títulos das Caixas */
+.caixa-widget h2 {
+    margin-top: 0;
+    color: var(--nivo-primaria);
+    border-left: 5px solid var(--nivo-secundaria);
+    padding-left: 12px;
+    font-size: 1.4rem;
+}
+
+/* Responsividade para Monitores */
+@media (min-width: 900px) {
+    .painel-container {
+        grid-template-columns: 2fr 1fr; 
+    }
+}
+
+/* Tema Escuro Adaptado */
+body.tema-escuro { 
+    background-color: #0d1117; 
+    color: #c9d1d9; 
+}
+body.tema-escuro .caixa-widget { 
+    background-color: #161b22; 
+    box-shadow: 0 6px 12px rgba(0,0,0,0.4);
+}
+body.tema-escuro .caixa-widget h2 { 
+    color: var(--nivo-acento); 
+}
